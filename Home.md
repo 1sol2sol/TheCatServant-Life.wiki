@@ -1,4 +1,4 @@
-##Commit Convention
+## Commit Convention
 
 |type|종류|
 |----|---|
