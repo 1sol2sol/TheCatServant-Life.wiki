@@ -1,4 +1,4 @@
-Welcome to the TheCatServant-Life wiki!
+##Commit Convention
 
 |type|종류|
 |----|---|
