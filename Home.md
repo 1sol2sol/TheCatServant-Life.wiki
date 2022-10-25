@@ -1,5 +1,7 @@
 # 🐈 집사생활 Wiki
 
+***
+
 ## Commit Convention
 
 |type|종류|
