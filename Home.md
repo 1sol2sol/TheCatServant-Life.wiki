@@ -1,4 +1,4 @@
-* # 🐈 집사생활 Wiki
+# 🐈 집사생활 Wiki
 
 ### 01 소개
 
@@ -18,7 +18,7 @@
 - 채팅 
 - 프로필 
 
-## Commit Convention
+### Commit Convention
 
 |type|종류|
 |----|---|
